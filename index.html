@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- navigation bar -->
+
+    <nav class="navbar">
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-center">
+            <img src="logo main.png" alt="Logo" class="logo" />
+        </div>
+        <div class="nav-menu">
+            <div class="nav-left">
+                <a href="#">Home</a>
+                <a href="#">For Patient</a>
+                <a href="#">For Referrers</a>
+                <a href="#">Contact Us</a>
+                <a href="#">About</a>
+                <a href="#">News</a>
+            </div>
+            <div class="nav-right">
+                <button class="email-btn">
+                    <i class="fas fa-envelope"></i> Praxis.Pfarr@hin.ch
+                </button>
+                <button class="phone-btn">
+                    <i class="fas fa-phone"></i> +41 77 534 51 45
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- navigation bar End-->
+
+    <!-- section 1 -->
+
+    <div class="hero-section">
+        <div class="content">
+            <h1>Out Of Pain,<br>Into Life</h1>
+            <p class="subheading">Holistic Pain Therapy Tailored To Your Needs.</p>
+            <div class="contact">
+                <span class="email">praxis.pfarr@hin.ch</span>
+                <div class="divider"></div>
+                <span class="phone">+41 7753 45145</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- section 1 End-->
+
+    <!-- section 2 -->
+
+    <section class="intro">
+        <!-- Background Text -->
+        <div class="intro-background-text">Introduction</div>
+        <!-- Centered Image -->
+        <div class="intro-center">
+            <img src="intro.png" alt="Dr. Juliane Pfarr">
+        </div>
+        <!-- Bottom Left Name & Title -->
+        <div class="intro-left-bottom">
+            <h1>Dr. Med.<br>Juliane Pfarr</h1>
+            <p>Specialist In Anesthesiology FMH<br>Specialized In Pain Medicine</p>
+        </div>
+        <!-- Right Boxes -->
+        <div class="intro-boxes">
+            <div class="card1">
+                <h3>Specialties</h3>
+                <ul>
+                    <li>Pain Disorders</li>
+                    <li>Chronic Pain</li>
+                    <li>Stress-Related Diseases</li>
+                    <li>Exhaustion</li>
+                    <li>Sleep Problems</li>
+                </ul>
+            </div>
+            <div class="card2">
+                <h3>Availability</h3>
+                <p>Monday to Friday<br><small>Appointments By Arrangement</small></p>
+            </div>
+            <div class="card3">
+                <h3>Languages</h3>
+                <ul>
+                    <li>German</li>
+                    <li>English</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- section 2 End-->
+    
+
+
+
+    <!-- section 3 starts-->
+
+<section class="painboxes">
+  <h2>Your Pain Medical <span>Support</span></h2>
+  <div class="painboxes-grid">
+    <div class="painbox">
+      <img src="tempImageLTZsvZ 1.png" alt="Icon 1">
+      <h3>Holistic Pain Medicine</h3>
+      <p>Individualized And Comprehensive Treatment Of Pain. I Don’t View Pain In Isolation, But Rather In The Interaction With Physical, Psychological, And Social Factors For A Sustainable Improvement In Your Quality Of Life.</p>
+    </div>
+
+    <div class="painbox">
+      <img src="Handshake.png" alt="Icon 2">
+      <h3>Trustful Therapeutic Relationship</h3>
+      <p>A Safe Space For Your Concerns. A Respectful, Appreciative Relationship Is At The Heart Of This. Your Concerns And Needs Are Taken Seriously – For Therapy On Equal Terms.</p>
+    </div>
+
+    <div class="painbox">
+      <img src="Stethoscope.png" alt="Icon 3">
+      <h3>Individual Diagnostics & Treatment Planning</h3>
+      <p>Tailored Therapy Instead Of A Standard Approach. Together, We Develop A Customized Diagnostic And Treatment Plan That Is Regularly Reviewed And Adjusted.</p>
+    </div>
+
+    <div class="painbox">
+      <img src="BookOpenText.png" alt="Icon 4">
+      <h3>Knowledge & Self-Competence</h3>
+      <p>Understanding What Pain Means. I Will Provide You With Knowledge Based On The Latest Research On How Pain Arises And What You Can Actively Do To Gain More Self-Determination In Managing Your Health.</p>
+    </div>
+
+    <div class="painbox">
+      <img src="Link.png" alt="Icon 5">
+      <h3>Interdisciplinary Collaboration</h3>
+      <p>Strong Together For Your Health. Through Close Cooperation With Specialists From Other Disciplines, We Ensure That All Relevant Aspects Of Your Situation Are Taken Into Account.</p>
+    </div>
+
+    <div class="painbox contact-box">
+      <h3>Contact Us →</h3>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
